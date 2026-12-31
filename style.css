@@ -105,3 +105,132 @@ footer{width:min(100% - 34px,920px);margin:auto;display:flex;justify-content:spa
 .firework{font-size:22px;letter-spacing:9px;color:#ffe0a9;margin-top:25px;text-shadow:0 0 15px #ffcc80;animation:twinkle 1.5s infinite alternate}
 @keyframes closingFade{from{opacity:0}to{opacity:1}}@keyframes closingText{to{opacity:1;transform:translateY(0)}}
 @media(max-width:620px){.carousel-slide{height:clamp(260px,78vw,390px)}.closing-content p:not(.script){font-size:16px}.closing-content .closing-emphasis{font-size:21px!important}}
+
+/* ==========================================================
+   AJUSTE FINAL DE PORTADA — iPhone y Android
+   Evita que el texto de la página choque con las letras
+   que ya vienen dentro del video.
+   ========================================================== */
+
+.opening-caption {
+  position: absolute;
+  top: clamp(5.2rem, 12vh, 8rem);
+  left: 5%;
+  right: 5%;
+  width: 90%;
+  max-width: 680px;
+  margin-inline: auto;
+  text-align: center;
+  z-index: 3;
+  padding: 0 8px;
+  text-shadow: 0 3px 16px rgba(0, 0, 0, 0.78);
+  opacity: 1;
+  transition: opacity 0.6s ease;
+  pointer-events: none;
+}
+
+.opening-caption span {
+  display: block;
+  margin: 0 0 clamp(8px, 1.8vh, 15px);
+  color: #ffe4ed;
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(8px, 2.2vw, 11px);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: clamp(1.2px, 0.35vw, 2.2px);
+  text-wrap: balance;
+}
+
+.opening-caption strong {
+  display: block;
+  color: #fffafc;
+  font-family: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 8.3vw, 58px);
+  font-weight: 600;
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.72);
+}
+
+.opening-caption em {
+  display: inline-block;
+  margin-top: 3px;
+  color: #ffb8d0;
+  font-family: "Great Vibes", cursive;
+  font-size: 1.08em;
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: 0;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.7);
+}
+
+/* Teléfonos compactos: reduce aún más el texto para liberar el centro. */
+@media screen and (max-width: 390px) {
+  .opening-caption {
+    top: max(5rem, 11vh);
+    left: 4%;
+    right: 4%;
+    width: 92%;
+  }
+
+  .opening-caption span {
+    font-size: 8px;
+    letter-spacing: 1.15px;
+    margin-bottom: 8px;
+  }
+
+  .opening-caption strong {
+    font-size: clamp(32px, 8.8vw, 39px);
+    line-height: 1;
+  }
+}
+
+/* iPhone y Android actuales: respeta la zona segura y la altura visible. */
+@media screen and (min-width: 391px) and (max-width: 620px) {
+  .opening-caption {
+    top: max(5.5rem, 12vh);
+    left: 5%;
+    right: 5%;
+    width: 90%;
+  }
+
+  .opening-caption strong {
+    font-size: clamp(36px, 9vw, 48px);
+  }
+}
+
+/* Pantallas pequeñas en horizontal o teléfonos con poca altura. */
+@media screen and (max-height: 700px) and (max-width: 900px) {
+  .opening-caption {
+    top: max(4.3rem, 9vh);
+  }
+
+  .opening-caption span {
+    margin-bottom: 6px;
+  }
+
+  .opening-caption strong {
+    font-size: clamp(30px, 7.5vw, 43px);
+  }
+}
+
+/* Tablets y pantallas grandes: conserva un ancho legible. */
+@media screen and (min-width: 621px) {
+  .opening-caption {
+    top: clamp(6rem, 13vh, 9rem);
+    width: min(82%, 680px);
+  }
+
+  .opening-caption strong {
+    font-size: clamp(48px, 6vw, 66px);
+  }
+}
+
+/* Respeta la preferencia de movimiento reducido del dispositivo. */
+@media (prefers-reduced-motion: reduce) {
+  .opening-caption,
+  .opening-caption em {
+    transition: none;
+  }
+}
