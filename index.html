@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#190f1d">
+<title>Michi, nuestra magia de conectar ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Great+Vibes&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="opening-video" id="openingVideo">
+  <video id="introVideo" autoplay muted playsinline webkit-playsinline preload="auto">
+    <source src="assets/intro-15-segundos.mp4" type="video/mp4">
+  </video>
+  <div class="opening-shade"></div>
+  <div class="opening-top"><span>C <b>♥</b> M</span><small>UNA HISTORIA PARA MICHI</small></div>
+  <div class="opening-caption" id="openingCaption">
+    <span>ANTES DE QUE TERMINE ESTE AÑO…</span>
+    <strong>Hay historias<br>que se sienten<br><em>como magia.</em></strong>
+  </div>
+  <div class="opening-bottom">
+    <button class="audio-toggle" id="openingSound">♫ ACTIVAR SONIDO</button>
+    <div class="opening-progress"><i id="openingProgress"></i></div>
+    <button class="floating-continue" id="continueIntro" disabled>CONTINUAR <span>→</span></button>
+    <small id="openingHint">Una pequeña sorpresa para ti, Michi. ❤️</small>
+  </div>
+  <button class="start-video-fallback" id="startVideoFallback">TOCA PARA INICIAR EL VIDEO</button>
+</div>
+
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<div class="festive-corner festive-tl" aria-hidden="true"></div>
+<div class="festive-corner festive-tr" aria-hidden="true"></div>
+<div class="festive-corner festive-bl" aria-hidden="true"></div>
+<div class="festive-corner festive-br" aria-hidden="true"></div>
+<header class="topbar"><div class="monogram">C <span>♥</span> M</div><div class="top-caption">UNA HISTORIA QUE ME GUSTA VIVIR</div><div class="top-date">31 · 12 · 2026</div></header>
+
+<main>
+<section class="screen intro" id="intro">
+  <div class="intro-frame">
+    <p class="script">Qué bonito coincidir contigo…</p>
+    <h1>Mi <em>Michi</em></h1>
+    <p class="intro-sub">Ahora sí, ven a recorrer conmigo algunos pedacitos de nuestra historia.</p>
+    <button class="primary" id="beginMemories">DESCUBRIR NUESTROS RECUERDOS <span>♥</span></button>
+  </div>
+</section>
+
+<section class="screen memories" id="memories">
+  <div class="section-label">CAPÍTULO 01 · NUESTROS RECUERDOS</div>
+  <p class="script">Unas cuantas cosas que guardo…</p>
+  <h2>porque contigo,<br>hasta lo sencillo se vuelve especial.</h2>
+  <p class="section-intro">No sé si tú recuerdas cada detalle como yo, pero hay momentos a los que me gusta volver. Toca cada recuerdo para verlo más cerquita.</p>
+  <div class="memory-list">
+    <article class="memory-card feature" data-photo="assets/recuerdo-01.webp">
+      <div class="memory-photo"><img src="assets/recuerdo-01.webp" alt="Michi sonriendo en una salida juntos" loading="lazy"></div>
+      <div class="memory-copy"><span>UN MOMENTO CONTIGO</span><h3>De esos días que se quedan</h3><p>Me encanta esta foto porque me recuerda lo bonito que es simplemente estar contigo, mirarte sonreír y sentir que no necesito que pase nada extraordinario.</p></div>
+    </article>
+    <article class="memory-card reverse" data-photo="assets/picnic.webp">
+      <div class="memory-photo"><img src="assets/picnic.webp" alt="Nuestro picnic juntos" loading="lazy"></div>
+      <div class="memory-copy"><span>NUESTRO PICNIC</span><h3>Un plan sencillo, un recuerdo enorme</h3><p>Una mantita, un ratito juntos y tú. A veces mi plan favorito no necesita más que eso.</p></div>
+    </article>
+    <article class="memory-card" data-photo="assets/puebla-01.webp">
+      <div class="memory-photo"><img src="assets/puebla-01.webp" alt="Recuerdo de nuestro paseo entre luces" loading="lazy"></div>
+      <div class="memory-copy"><span>NUESTRAS SALIDAS</span><h3>Y todos los lugares que nos faltan</h3><p>Quiero que esta sea una de tantas aventuras. Que sigamos conociendo lugares, tomando fotos medio chuecas y riéndonos de cualquier cosa.</p></div>
+    </article>
+  </div>
+  <div class="gallery-heading"><div><span>CAPÍTULO 02</span><h3>Mi álbum favorito: tú y yo</h3></div><p>6 recuerdos para volver a sonreír</p></div>
+  <div class="gallery" id="gallery">
+    <button class="photo-tile tall" data-full="assets/recuerdo-03.webp"><img src="assets/recuerdo-03.webp" alt="Un beso bajo las luces" loading="lazy"><span>Un beso que guardo ❤️</span></button>
+    <button class="photo-tile" data-full="assets/recuerdo-04.webp"><img src="assets/recuerdo-04.webp" alt="Paseando juntos" loading="lazy"><span>Tu compañía</span></button>
+    <button class="photo-tile" data-full="assets/puebla-01.webp"><img src="assets/puebla-01.webp" alt="Juntos bajo las luces" loading="lazy"><span>Una aventura más</span></button>
+    <button class="photo-tile" data-full="assets/recuerdo-06.webp"><img src="assets/recuerdo-06.webp" alt="Una selfie juntos" loading="lazy"><span>Nuestras pequeñas cosas</span></button>
+    <button class="photo-tile tall" data-full="assets/recuerdo-07.webp"><img src="assets/recuerdo-07.webp" alt="Un momento juntos" loading="lazy"><span>Contigo, siempre hay plan</span></button>
+    <button class="photo-tile" data-full="assets/recuerdo-08.webp"><img src="assets/recuerdo-08.webp" alt="Michi disfrutando un café" loading="lazy"><span>Mi Michi bonita</span></button>
+  </div>
+  <div class="center"><button class="primary" id="toQuiz">SEGUIR CON NUESTRA HISTORIA <span>→</span></button></div>
+</section>
+
+<section class="screen distance-story" id="distanceStory">
+  <div class="section-label">CAPÍTULO 03 · DOS ESTADOS, UN MISMO CORAZÓN</div>
+  <p class="script">Entre tú y yo hay un caminito…</p>
+  <h2>72 kilómetros<br>que nos acercan.</h2>
+  <p class="section-intro">Tú en Morelos y yo en el Estado de México. Dos lugares, dos rutinas y un camino que a veces se siente largo… pero que siempre vale la pena cuando al final puedo verte.</p>
+  <div class="route-scene">
+    <div class="route-sky"><span class="star s1">✦</span><span class="star s2">✧</span><span class="star s3">✦</span><span class="star s4">✧</span>
+      <div class="route-moon">☾</div>
+      <div class="route-line"><i class="route-heart">♥</i><span class="route-distance">72 KM</span></div>
+      <div class="route-endpoints">
+        <div class="route-place"><div class="route-pin">⌂</div><b>ESTADO DE MÉXICO</b><small>Donde comienza mi camino</small></div>
+        <div class="route-place"><div class="route-pin pink">♡</div><b>MORELOS</b><small>Donde me espera mi Michi</small></div>
+      </div>
+      <div class="route-lights"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+  <div class="distance-letter">
+    <p>Hay días en los que quisiera que esos 72 kilómetros fueran solamente unos pasos. Poder aparecer de repente, abrazarte por la espalda y preguntarte cómo estuvo tu día.</p>
+    <p>Pero también pienso que qué bonito es tener a alguien a quien sí dan ganas de ir a ver, alguien con quien cada despedida trae la ilusión del próximo encuentro.</p>
+    <strong>No importa si el camino empieza en Estado de México o termina en Morelos; me gusta que, de alguna manera, nuestros caminos se hayan encontrado.</strong>
+  </div>
+  <p class="distance-sign">Y todavía nos quedan muchos caminos por recorrer, Michi. ✨</p>
+  <div class="center"><button class="primary" id="toQuiz">AHORA SÍ, VAMOS A JUGAR <span>→</span></button></div>
+</section>
+
+<section class="screen quiz" id="quiz">
+  <div class="section-label">CAPÍTULO 03 · UNA PEQUEÑA ACTIVIDAD</div>
+  <p class="script">A ver, Michi…</p>
+  <h2>¿Cuánto recuerdas<br>de lo nuestro?</h2>
+  <p class="section-intro">No hay calificación ni respuestas malas. Solo quiero jugar un ratito contigo. ❤️</p>
+  <div class="quiz-card">
+    <div class="quiz-progress"><span id="quizProgress"></span></div>
+    <div class="quiz-meta"><span id="questionNumber">PREGUNTA 1 DE 4</span><span>♥</span></div>
+    <h3 id="questionText">¿Qué plan repetirías conmigo?</h3>
+    <div class="options" id="options"></div>
+    <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Elige la que más te guste.</p>
+    <button class="primary next-question" id="nextQuestion" disabled>CONTINUAR <span>→</span></button>
+  </div>
+</section>
+
+<section class="screen finale" id="finale">
+  <div class="finale-glow"></div>
+  <div class="section-label">EL ÚLTIMO CAPÍTULO · PARA MICHI</div>
+  <p class="script">Y ahora sí…</p>
+  <h2>un pedacito de<br>nuestra historia.</h2>
+  <p class="final-message">Michi, entre tantos lugares, personas y caminos, qué bonito que la vida nos haya permitido coincidir. Estos 72 kilómetros no siempre se sienten cortitos, pero cada abrazo hace que valga la pena.</p>
+  <p class="final-message strong">Quiero seguir conociéndote, cuidando lo que tenemos, haciendo planes, viajando, riéndonos y creando recuerdos que algún día podamos volver a mirar así, con una sonrisa.</p>
+  <p class="signature">Te quiero, Michi. <span>— Cris</span></p>
+  <div class="music-heading"><span class="music-note-icon">♫</span><div><b>La magia de conectar</b><small>Edén Muñoz · Para nosotros. ❤️</small></div></div>
+  <div class="memory-carousel" id="memoryCarousel" aria-label="Carrusel de nuestros recuerdos">
+    <div class="carousel-track" id="carouselTrack">
+      <figure class="carousel-slide"><img src="assets/recuerdo-01.webp" alt="Un recuerdo de Michi"><figcaption>Tu sonrisa, mi lugar feliz.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/picnic.webp" alt="Nuestro picnic"><figcaption>Un picnic y todo el tiempo del mundo.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/recuerdo-03.webp" alt="Un beso juntos"><figcaption>De esos besos que se quedan.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/recuerdo-04.webp" alt="Un paseo juntos"><figcaption>Qué bonito coincidir contigo.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/puebla-01.webp" alt="Una aventura juntos"><figcaption>Un viaje más en nuestra historia.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/recuerdo-06.webp" alt="Una foto juntos"><figcaption>Nosotros, así de bonito.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/recuerdo-07.webp" alt="Un recuerdo compartido"><figcaption>Mi compañía favorita.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/recuerdo-08.webp" alt="Michi disfrutando un momento"><figcaption>Mi Michi bonita.</figcaption></figure>
+      <figure class="carousel-slide"><img src="assets/recuerdo-09.webp" alt="Otro recuerdo de nosotros"><figcaption>Y que vengan muchos más.</figcaption></figure>
+    </div>
+    <div class="carousel-dots" id="carouselDots" aria-hidden="true"></div>
+    <div class="carousel-caption">NUESTROS MOMENTOS · UNO POR UNO</div>
+  </div>
+  <p class="music-status" id="musicStatus">Nuestra canción y nuestros recuerdos… quédate un ratito. ❤️</p>
+  <audio id="finalSong" preload="auto">
+    <source src="assets/la-magia-de-conectar.mp3" type="audio/mpeg">
+  </audio>
+  <div class="last-line">Y si volviera a empezar…<br><em>me seguiría gustando encontrarte.</em></div>
+</section>
+
+<section class="screen closing-screen" id="closingScreen">
+  <div class="closing-wash"></div>
+  <div class="closing-content" id="thanksContent">
+    <div class="closing-ornament">✦　♡　✦</div>
+    <p class="script">Antes de que termine este momento…</p>
+    <h2>Gracias, Michi.</h2>
+    <p>Por cada sonrisa, cada abrazo, cada aventura y por dejarme compartir un pedacito de tu vida.</p>
+    <p class="closing-emphasis">Qué suerte la mía de coincidir contigo.</p>
+    <span class="closing-sign">Con cariño, Cris ♥</span>
+  </div>
+  <div class="closing-content welcome-content" id="welcomeContent">
+    <div class="closing-ornament">✧　✦　✧</div>
+    <p class="script">Un nuevo capítulo nos espera…</p>
+    <h2 class="welcome-title">Welcome<br><em>2027</em></h2>
+    <p>Que nos encuentre juntos, haciendo planes, cumpliendo sueños y llenando el camino de recuerdos nuevos.</p>
+    <p class="closing-emphasis">Feliz año nuevo, mi Michi. ❤️</p>
+    <span class="closing-sign">Con amor, Cris</span>
+    <div class="firework">✦　✧　✷　✧　✦</div>
+  </div>
+</section>
+</main>
+
+<div class="eden-sticker" id="edenSticker" aria-hidden="true"><div class="eden-speech">¡Para Michi! 💗</div><img src="assets/eden-munoz-caricatura.png" alt=""></div>
+<div class="lightbox" id="lightbox"><button id="closeLightbox" aria-label="Cerrar">×</button><img id="lightboxImage" src="" alt="Recuerdo ampliado"></div>
+<footer><span>HECHO CON CARIÑO POR CRIS</span><span>PARA MICHI · 31.12.2026 ♥</span></footer>
+<script src="script.js"></script>
+</body></html>
